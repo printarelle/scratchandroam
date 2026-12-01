@@ -13,19 +13,24 @@
     "irish passport china visa",
     "uk passport china visa free",
     "do eu citizens need a visa for china",
-    "until when is china visa free"
+    "until when is china visa free",
+    "china visa free 2027"
    ],
-   "a": "It depends on your passport. The Chinese embassy in Ireland lists Ireland among 38 countries whose ordinary passport holders can enter without a visa for up to 30 days, for tourism, business, family or friend visits, exchange or transit. The visa centre site gives 31 December 2026 as the end of the 30-day policy, while the embassy page gives no end date, so check the date close to departure. Bring a passport valid for your whole stay. The embassy recommends carrying an onward ticket, hotel booking or invitation. No limit on entries is stated, and staying past 30 days needs a visa or stay permit. Rules change.",
+   "a": "It depends on your passport. On 1 December 2026 China's Foreign Ministry extended 30 day visa-free entry for 49 countries, Ireland and the UK included, to 24:00 Beijing time on 31 December 2028. It covers ordinary passports for business, tourism, family or friend visits, exchanges or transit. Bring a passport valid for your whole stay. The embassy recommends carrying an onward ticket, hotel booking or invitation. Staying past 30 days needs a visa or stay permit. Rules change.",
    "slug": "china-visa-free-30-days",
    "yt": "",
    "rel": [
     "arrival-card-pc",
     "first-trip-checklist"
    ],
-   "src": "Chinese Embassy in Ireland, page dated 4 Dec 2024 (official); Chinese Visa Application Service Center common questions (official)",
-   "chk": "2026-10-29",
+   "src": "China's Ministry of Foreign Affairs notice, 1 Dec 2026 (official); Chinese Embassy in Ireland, page dated 4 Dec 2024 (official)",
+   "chk": "2026-12-01",
    "st": "needs official check",
    "links": [
+    [
+     "China's Ministry of Foreign Affairs: visa-free extended to 31 Dec 2028 (official)",
+     "https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html"
+    ],
     [
      "Chinese Embassy in Ireland: visa-free entry (official)",
      "https://ie.china-embassy.gov.cn/eng/qzfw/202412/t20241219_11506444.htm"

@@ -204,7 +204,7 @@ CLUSTERS=[
    ("first-time-in-china","The full plan, in order","Start here: every step from entry rules to packing"),
    ("travelling-to-china-from-ireland","Getting there from Ireland","Visa-free entry, flights and the first-week setup"),
    ("china-visa-free-30-days","Do you need a visa?","Visa-free entry and the 30-day rule"),
-   ("china-visa-free-2027-countries","Visa-free in 2027?","The country list and what is not confirmed yet"),
+   ("china-visa-free-2027-countries","Visa-free in 2027 and 2028?","Extended to 31 Dec 2028: the 49 countries"),
    ("china-arrival-card-pc","Arrival card on a computer","The form, step by step"),
    ("china-arrival-card-alipay","Arrival card on your phone","The same form inside Alipay"),
    ("china-before-you-fly-checklist","Safety and backups","Insurance, documents, emergency numbers, plan B"),
@@ -657,8 +657,8 @@ GUIDE_DEALS={
  "first-time-in-china":(["Firsty","Airalo","Kiwi.com","Welcome Pickups","GetTransfer"],"An eSIM for the internet on landing, flights, and a transfer from the airport so the first hour is easy."),
  "china-before-you-fly-checklist":(["Firsty","Airalo","NordVPN","ExpressVPN","Welcome Pickups","GetTransfer"],"An eSIM and two VPNs for step 4, and an airport transfer for step 10, so your first day stays simple."),
  "food-delivery-in-china-for-foreigners-meituan":(["Firsty","Airalo"],"You need mobile data to order, chat with the rider and pay, so sort your eSIM before you fly."),
- "china-visa-free-2027-countries":(["Kiwi.com"],"Flights for a 2027 trip. Until China publishes a notice, I would pick a fare you can change."),
- "china-visa-free-30-days":(["Kiwi.com"],"Flights for a trip that fits inside the 30 days and before 31 December 2026."),
+ "china-visa-free-2027-countries":(["Kiwi.com"],"Flights for a 2027 or 2028 trip. Visa-free entry now runs to 31 December 2028, and I still pick a fare I can change."),
+ "china-visa-free-30-days":(["Kiwi.com"],"Flights for a trip that fits inside the 30 days, before 31 December 2028."),
  "travelling-to-china-from-ireland":(["Kiwi.com","Firsty","Airalo","NordVPN","ExpressVPN","Welcome Pickups","GetTransfer"],"Flights, an eSIM, a VPN and an airport transfer, in the order you need them."),
 }
 def guide_deals_b(slug):

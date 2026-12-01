@@ -10,7 +10,7 @@ def _two(a,b):
 
 IE_STEPS=[
  ("Check the entry rules for your own passport",
-  "Right now ordinary passports from Ireland, the UK and most EU countries can enter China without a visa for up to 30 days, for tourism, business, visiting family or friends, exchanges or transit. The policy runs until 24:00 Beijing time on 31 December 2026, and nothing has been announced for 2027. I keep the details, the border documents and the date maths on one page: <a href=\"/guides/china-visa-free-30-days/\">China visa free for 30 days</a>. Open the embassy page linked there once more before you fly, because this is the part that can change."),
+  "Right now ordinary passports from Ireland, the UK and most EU countries can enter China without a visa for up to 30 days, for tourism, business, visiting family or friends, exchanges or transit. On 1 December 2026 China extended the policy to 24:00 Beijing time on 31 December 2028. I keep the details, the border documents and the date maths on one page: <a href=\"/guides/china-visa-free-30-days/\">China visa free for 30 days</a>. Open the embassy page linked there once more before you fly, because this is the part that can change."),
  ("Pick your route: nonstop or a change of planes",
   "China Eastern started a nonstop Dublin to Shanghai flight in July 2026, three times a week on an Airbus A350-900 (RTE, 20 July 2026). The embassy article also mentions nonstop flights to Beijing and puts the flight at about 10 hours in the air. I could not confirm Beijing myself, so check the airline site for days and times. I have not flown the nonstop yet. I have flown to Shanghai with a change in London, and with a change in Helsinki, and in December we fly Cork, London, Chengdu. When you compare fares, look at the full price per person with seats and bags added, because the first price you see often leaves them out. I am not quoting fares here, since they change every day."),
  ("Fill in the free arrival card before you fly",
@@ -28,7 +28,7 @@ IE_STEPS=[
 ]
 
 IE_FAQ=[
- ("Do I need a visa to travel to China from Ireland?","With an ordinary Irish passport you can currently enter visa free for up to 30 days, for tourism, business, visiting family or friends, exchanges or transit. The policy runs until 24:00 Beijing time on 31 December 2026 and nothing is announced for 2027. Check the embassy page before you book."),
+ ("Do I need a visa to travel to China from Ireland?","With an ordinary Irish passport you can currently enter visa free for up to 30 days, for tourism, business, visiting family or friends, exchanges or transit. On 1 December 2026 China extended it to 24:00 Beijing time on 31 December 2028. Check the embassy page before you book."),
  ("Is there a direct flight from Ireland to China?","Yes to Shanghai. RTE reported on 20 July 2026 that China Eastern has started a nonstop Dublin to Shanghai service on an Airbus A350-900, three times a week. The embassy article also says there are nonstop flights to Beijing, which I could not confirm. From Cork I would change planes, and so far I have changed in London and in Helsinki."),
  ("How long is the flight from Ireland to China?","The embassy article says about 10 hours in the air on the nonstop. With a change, the total depends on the connection, so compare the full journey time and not just the flying time."),
  ("Can I use my Irish bank card in China?","The embassy article says Visa and Mastercard are accepted at almost every major shopping centre. I use Alipay and WeChat Pay with my foreign card, and I link both guides above. I would not rely on one way to pay."),
@@ -38,6 +38,7 @@ IE_FAQ=[
 ]
 
 IE_SOURCES=[
+ ("China's Ministry of Foreign Affairs, Department of Consular Affairs: notice extending the unilateral visa-free policy to 31 Dec 2028 (1 Dec 2026)","https://www.mfa.gov.cn/wjbzwfwpt/kzx/tzgg/202612/t20261201_12070696.html",True),
  ("Embassy of China in Ireland: FAQ on visa-free entry","https://ie.china-embassy.gov.cn/eng/qzfw/202412/t20241219_11506444.htm",True),
  ("Embassy of China in Ireland: notice on extending the unilateral visa-free policy (4 Nov 2025)","https://ie.china-embassy.gov.cn/eng/qzfw/202511/t20251104_11746287.htm",True),
  ("China tax-free shopping for overseas visitors (official)","https://taxfree.mofcom.gov.cn/taxfreeEnPc/index.html",True),
